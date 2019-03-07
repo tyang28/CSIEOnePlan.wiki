@@ -1,5 +1,3 @@
-Welcome to the CSIEOnePlan wiki!
-Project Technical Plan
 Project: 1Plan (career planning website for college students)
 Team Members: Yunfei Li, Jess Yang, Janet Wang
 
