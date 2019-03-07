@@ -1,0 +1,58 @@
+Welcome to the CSIEOnePlan wiki!
+Project Technical Plan
+Project: 1Plan (career planning website for college students)
+Team Members: Yunfei Li, Jess Yang, Janet Wang
+
+Iteration 1
+Due: 2/17/19
+Duration: 2 weeks
+Tasks: 
+Week 1: 
+-	Fill out the first part of business canvas
+
+Week 2: 
+-	Fill out the second part of business canvas
+-	Interviewed Tom Black and shifted the focus from graduation degree audit to career planning platform
+-	Analyze the customers and further develop the business idea
+
+Iteration 2
+Due: 3/14/19
+Duration 3 weeks
+Tasks:
+Week 3: 
+-	Fill out the third part of business canvas
+-	Clear Target customer portrait
+-	 Finalize the ideas and drew the input output data diagram
+
+Week 4: 
+-	incorporated the badge system and updated the input output data diagram
+-	Started version I website design
+-	Website domain registration
+
+Week 5: 
+-	Update Version II website (basic design, introduction page, front page)
+
+Iteration 3
+Due: 4/4/19
+Duration: 3 weeks
+Tasks:
+Week 6: 
+-	Build and implement basic framework for the website 
+(home page, login… etc)
+
+Week 7: 
+-	 Figure out the API scraping the data for job requirements 
+
+Week 8:
+-	Import data (at least some data) and implement algorithm mapping courses and soft skills to the jobs
+
+Iteration 4
+Tasks:
+Due: 4/25/19
+Duration: 3 weeks
+Week 9: 
+-	Import one department academic course into the website and figure out the mapping skills
+Week 10: 
+-	Test model and presentation
+Week 11: 
+-	Final adjustments
